@@ -19,7 +19,7 @@ The `session` and `client` fixtures are function-scoped (pytest's default), mean
 
 Run tests with:
 ```bash
-./scripts/test.sh
+./scripts/backend-test.sh
 ```
 
 ## Notes
