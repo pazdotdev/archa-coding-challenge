@@ -14,18 +14,14 @@ A full-stack application for managing Expense Categories and Expense Codes, with
 
 ### Prerequisites
 
-- Python 3.12+ with a virtual environment
+- Python 3.10+
 - Node.js 18+
 
 ### Backend
 
 ```bash
-# Create and activate the virtual environment
-python -m venv .venv
-source .venv/bin/activate
-
-# Install dependencies
-pip install -r requirements.txt
+# Create venv and install dependencies
+./scripts/backend-setup.sh
 
 # Start the backend (http://localhost:8000)
 ./scripts/backend-start.sh
@@ -33,8 +29,6 @@ pip install -r requirements.txt
 # Run backend tests
 ./scripts/backend-test.sh
 ```
-
-Note: the scripts activate the virtual environment automatically, so you only need to activate it manually for the initial `pip install`.
 
 ### Frontend
 
